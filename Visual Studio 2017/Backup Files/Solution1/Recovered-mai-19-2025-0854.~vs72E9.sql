@@ -1,0 +1,2 @@
+ALTER TABLE Surahs
+ADD NumOfHizb INT NULL;

@@ -1,0 +1,10 @@
+INSERT INTO users (username, password, role) 
+VALUES 
+('admin', MD5('admin*'), 'admin'),
+('user1', MD5('user1'), 'Administration '),
+('user2', MD5('user2'), 'Traveaux Neuf '),
+('user3', MD5('user3'), 'Approvisionnement '),
+('user4', MD5('user4'), 'Commercial '),
+('user5', MD5('user5'), 'Production '),
+('user6', MD5('user6'), 'Matière première'),
+('user7', MD5('user7'), 'Maintenance ');

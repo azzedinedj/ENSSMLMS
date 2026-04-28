@@ -1,0 +1,12 @@
+1 Administration 
+  - DG 
+  - DFC
+  - DRH
+  - AUDIT
+  - INVEST
+2 Traveaux Neuf 
+3 Approvisionnement 
+4 Commercial 
+5 Production 
+6 Matière première 
+7 Maintenance 

@@ -1,0 +1,2 @@
+ALTER TABLE Students
+ADD EndPlace NVARCHAR(100);

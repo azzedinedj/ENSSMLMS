@@ -1,0 +1,3 @@
+CREATE DATABASE QuranSchoolDB;
+GO
+USE QuranSchoolDB;

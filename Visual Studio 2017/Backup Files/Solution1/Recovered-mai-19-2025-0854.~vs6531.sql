@@ -1,0 +1,2 @@
+UPDATE Surahs SET HizbNumber = 5 WHERE Name = '??????';
+
